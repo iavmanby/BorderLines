@@ -6548,3 +6548,4 @@
 {"timestamp":"2026-11-28T19:18:21.048Z","data":[{"name":"Benyakoni","carLastHour":6,"carLastDay":216,"currentCar":0},{"name":"Kamennii Log","carLastHour":14,"carLastDay":220,"currentCar":0}]}
 {"timestamp":"2026-11-29T00:55:32.186Z","data":[{"name":"Benyakoni","carLastHour":9,"carLastDay":234,"currentCar":0},{"name":"Kamennii Log","carLastHour":5,"carLastDay":223,"currentCar":0}]}
 {"timestamp":"2026-11-29T08:08:39.988Z","data":[{"name":"Benyakoni","carLastHour":20,"carLastDay":246,"currentCar":3},{"name":"Kamennii Log","carLastHour":19,"carLastDay":237,"currentCar":17}]}
+{"timestamp":"2026-11-29T17:17:49.481Z","data":[{"name":"Benyakoni","carLastHour":25,"carLastDay":322,"currentCar":3},{"name":"Kamennii Log","carLastHour":16,"carLastDay":304,"currentCar":1}]}
